@@ -19,5 +19,5 @@ Use consistent spacing, padding, control heights, text baselines, and alignment 
 
 Reproduce the problem or identify concrete evidence in logs and the relevant code. Trace the behavior through the layout, state, events, and callbacks to find its cause. Compare plausible explanations where evidence is incomplete. Fix the underlying issue at the appropriate boundary rather than hiding symptoms with arbitrary delays, repeated retries, or unexplained offsets. Check the original failure and any affected interactions after the change. Add a focused regression check when practical. If runtime or visual testing is unavailable, state what remains unverified.
 
-For detailed example patterns, read [references/examples.md](references/examples.md). Adapt these patterns to the actual library. Do not copy their method names into an incompatible API.
+For detailed example patterns, read [examples.md](examples.md). Adapt these patterns to the actual library. Do not copy their method names into an incompatible API.
 
